@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Moin Tamboli</h1>
+    <p>Web Developer in Training</p>
+  </header>
+
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am a <strong>student</strong> learning web development. I enjoy building
+         simple, clean and useful web pages.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Data Science</li>
+        <li>Web Developement</li>
+        <li>Java</li>
+        <li>AI ML</li>
+        <li>JavaScript</li>
+        <li>GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card glass">
+          <img src="https://i.pinimg.com/736x/1d/db/20/1ddb2007d04d09e905c9d6684f378b6d.jpg" alt="Screenshot of a healthcare project">
+          <h3>Healthcare </h3>
+          <p>A healthcare website in which user can book an appointment.</p>
+        </article>
+        <article class="card glass">
+          <img src="https://i.pinimg.com/736x/ac/85/0b/ac850bb930bd73c821c3f49e9a4b40ff.jpg" alt="Screenshot of a ebook store">
+          <h3>Ebook Store</h3>
+          <p>User can buy or rent books.</p>
+        </article>
+        <article class="card glass">
+          <img src="https://i.pinimg.com/736x/91/a9/fb/91a9fbc9038077e70e253252ddce7cb4.jpg" alt="Screenshot of a wallpaper-hub">
+          <h3>Wallpaper Hub</h3>
+          <p>A website to download wallpapers.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
